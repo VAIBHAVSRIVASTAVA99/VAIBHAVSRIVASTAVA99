@@ -1,43 +1,32 @@
-<h1 align="center">Hi 👋, I'm Vaibhav</h1>
-<h3 align="center">A passionate Full stack developer</h3>
+# Hello 👋
 
-[![](https://visitcount.itsvg.in/api?id=vaibhavgarg25&icon=0&color=0)](https://visitcount.itsvg.in)
+**Hi, I'm Vaibhav, a software engineer focused on backend development. My work mainly revolves around building APIs, microservices, and event-driven systems. I enjoy understanding how systems work behind the scenes, solving engineering problems, and finding better ways to design and build software.**
 
-- 🔭 I’m currently working on **MERN STACK**
+## About Me
 
-- 👯 I’m looking to collaborate on **Open Source Projects**
+- Focused on backend development and system design
+- Working primarily with **TypeScript**, **Node.js**, **PostgreSQL**, and **AWS**
+- Interested in **microservices**, **distributed systems**, and **event-driven architectures**
+- Experienced with **MERN**, **Next.js**, and **Python** through full-stack development
 
-- 💬 Ask me about **Web Technologies**
+## Technical Stack
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<div align="left">
-  <a href="[https://www.linkedin.com/in/vaibhav-garg-0b778a2a2](https://www.linkedin.com/in/vaibhav-srivastava-56141b30a/)" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-</div>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,c,py,cpp,&perline=14" alt="Languages" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,tailwind,adonis,react,vite,postgres,mongodb,express,redis,dynamodb,astro,sqlite,webpack,nextjs,selenium,redux,jest,sass,prisma,firebase,flask,threejs,fastapi,mysql,supabase&perline=14" alt="Frameworks, databases and tools" />
+</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-</div>
+## Areas of Focus
 
-<br>
+- **Backend Development:** Building REST APIs, microservices, API contracts, and designing database schemas
+- **Event-Driven Architecture:** Working with message queues and pub/sub using AWS SNS, SQS, Redis, and BullMQ
+- **System Design:** Understanding service interactions, distributed systems, and designing scalable backend architectures
+- **Performance & Reliability:** Database optimization, indexing, monitoring, debugging, and improving system performance
 
+## Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vaibhav-srivastava-56141b30a/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>
+  <a href="mailto:srivastavavaibhav499@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email" /></a>
+</p>
